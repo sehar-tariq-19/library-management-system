@@ -1,0 +1,2 @@
+BookNest — Library Management System
+Extract booknest into C:\xampp\htdocs. Start Apache and MySQL. Import database.sql using localhost/phpmyadmin. Open http://localhost/booknest/. Default local MySQL credentials are in db.php. Internet required for CDN libraries. Local educational demo only, no authentication. Vercel default deployment does not run PHP; use PHP/MySQL hosting for online deployment. Do not expose publicly without access controls.
